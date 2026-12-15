@@ -4,7 +4,6 @@ import { ModalProvider } from "@/components/common/modal-context";
 import { TourDialog } from "@/components/common/tour-dialog";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
-// @ts-ignore: Next.js provides type declarations for global CSS imports.
 import "./globals.css";
 
 export const metadata: Metadata = {
